@@ -55,7 +55,7 @@
           "question": "While the students _____ for the bus, it began to rain.",
           "options": [
             "were waiting",
-            "waited",
+            "wait",
             "have waited",
             "are waiting"
           ],
@@ -121,7 +121,7 @@
           "question": "The ground is wet because it _____ for several hours.",
           "options": [
             "rains",
-            "rained",
+            "is raining",
             "has been raining",
             "had rained"
           ],
@@ -133,7 +133,7 @@
           "options": [
             "have been waiting",
             "are waiting",
-            "waited",
+            "wait",
             "had been waiting"
           ],
           "correctAnswer": 3
@@ -144,7 +144,7 @@
           "options": [
             "lived",
             "lives",
-            "was living",
+            "is living",
             "has lived"
           ],
           "correctAnswer": 0
@@ -175,7 +175,7 @@
           "id": "16",
           "question": "I _____ a book when my friend phoned me.",
           "options": [
-            "read",
+            "am reading",
             "have read",
             "had read",
             "was reading"
@@ -237,7 +237,7 @@
           "question": "While the students ___ for the exam, the lights suddenly went out.",
           "options": [
             "were studying",
-            "studied",
+            "study",
             "have studied",
             "had studied"
           ],
@@ -250,7 +250,7 @@
             "has rung",
             "rang",
             "had rung",
-            "was ringing"
+            "is ringing"
           ],
           "correctAnswer": 1
         },
@@ -269,7 +269,7 @@
           "id": "4",
           "question": "Mona ___ her bag, picked up her coat and left the room.",
           "options": [
-            "had taken",
+            "takes",
             "was taking",
             "has taken",
             "took"
@@ -283,7 +283,7 @@
             "was walking",
             "had walked",
             "have walked",
-            "walked"
+            "walk"
           ],
           "correctAnswer": 0
         },
@@ -293,7 +293,7 @@
           "options": [
             "have visited",
             "visited",
-            "were visiting",
+            "are visiting",
             "had visited"
           ],
           "correctAnswer": 1
@@ -305,7 +305,7 @@
             "waited",
             "has waited",
             "had been waiting",
-            "was waiting"
+            "is waiting"
           ],
           "correctAnswer": 2
         },
@@ -325,8 +325,8 @@
           "question": "I ___ my homework when my friend called to invite me out.",
           "options": [
             "was finishing",
-            "had finished",
-            "finished",
+            "has finished",
+            "finishes",
             "have finished"
           ],
           "correctAnswer": 0
@@ -338,7 +338,7 @@
             "has closed",
             "closed",
             "was closing",
-            "had closed"
+            "closes"
           ],
           "correctAnswer": 1
         },
@@ -414,8 +414,8 @@
           "options": [
             "had been working",
             "has worked",
-            "worked",
-            "was working"
+            "works",
+            "is working"
           ],
           "correctAnswer": 0
         },
@@ -447,7 +447,7 @@
           "options": [
             "have played",
             "had played",
-            "played",
+            "play",
             "were playing"
           ],
           "correctAnswer": 3
@@ -551,7 +551,7 @@
           "question": "Complete the sentence with the correct passive form: The invitations ____ by the secretary every year.",
           "options": [
             "are sent",
-            "were sent",
+            "is sent",
             "have sent",
             "are being sent"
           ],
@@ -561,7 +561,7 @@
           "id": "10",
           "question": "Complete the sentence with the correct passive form: The bridge ____ by engineers in 2018.",
           "options": [
-            "was being designed",
+            "is being designed",
             "was designed",
             "has been designed",
             "is designed"
@@ -629,7 +629,7 @@
           "options": [
             "would have checked",
             "would has been checked",
-            "would be checked",
+            "would been checked",
             "would have been checked"
           ],
           "correctAnswer": 3
@@ -697,7 +697,7 @@
         },
         {
           "id": "2",
-          "question": "Last month, we ___ before our journey.",
+          "question": "Last month, we ___ before our journey; the mechanic did the work.",
           "options": [
             "had the car checking",
             "had the car checked",
@@ -840,7 +840,7 @@
         },
         {
           "id": "15",
-          "question": "The storm damaged our roof, so we ___ immediately.",
+          "question": "The storm damaged our roof, so we ___ immediately; a builder did it for us.",
           "options": [
             "had the roof repairing",
             "had repaired the roof",
@@ -1141,9 +1141,9 @@
           "question": "The last train to Aleppo ______ at 10:15 tonight.",
           "options": [
             "leaves",
-            "will be leaving",
-            "will leave",
-            "is leaving"
+            "left",
+            "has left",
+            "leaving"
           ],
           "correctAnswer": 0
         },
@@ -1317,9 +1317,9 @@
           "question": "The flight ______ at 6:40 tomorrow morning, according to the timetable.",
           "options": [
             "departs",
-            "will be departing",
-            "is departing",
-            "will depart"
+            "departed",
+            "has departed",
+            "departing"
           ],
           "correctAnswer": 0
         },
@@ -1700,7 +1700,7 @@
         },
         {
           "id": "11",
-          "question": "If we _____ enough time, we would have explored the old town.",
+          "question": "If we _____ enough time yesterday, we would have explored the old town.",
           "options": [
             "have had",
             "would have had",
@@ -1919,7 +1919,7 @@
           "options": [
             "had arrived",
             "would arrive",
-            "arrived",
+            "arriving",
             "arrives"
           ],
           "correctAnswer": 1
@@ -1952,7 +1952,7 @@
           "options": [
             "would put",
             "keeps",
-            "put",
+            "puts",
             "had put"
           ],
           "correctAnswer": 0
@@ -1983,7 +1983,7 @@
           "id": "16",
           "question": "The baby keeps waking up at night. Her parents wish she ____ through the night.",
           "options": [
-            "slept",
+            "has slept",
             "sleeps",
             "had slept",
             "would sleep"
@@ -2345,7 +2345,7 @@
         },
         {
           "id": "8",
-          "question": "___ you have to show your identity card at the entrance?",
+          "question": "___ you have to show your identity card at the entrance yesterday?",
           "options": [
             "Should",
             "Have",
@@ -2618,7 +2618,7 @@
           "question": "Which sentence expresses prohibition rather than lack of obligation?",
           "options": [
             "You do not have to use the lift.",
-            "You needn't use the lift.",
+            "You shouldn't use the lift.",
             "You don't have to use the lift.",
             "You mustn't use the lift."
           ],
@@ -2745,7 +2745,7 @@
           "question": "Lina said, “My brother got married a year ago.” Choose the correct report.",
           "options": [
             "Lina said that her brother had got married the next year.",
-            "Lina said that her brother got married a year before.",
+            "Lina said that her brother gets married a year before.",
             "Lina said that her brother had got married a year before.",
             "Lina said that my brother had got married a year ago."
           ],
@@ -3133,7 +3133,7 @@
         },
         {
           "id": "18",
-          "question": "Choose the correctly formed sentence beginning with “Here”.",
+          "question": "Choose the correctly inverted sentence beginning with “Here”.",
           "options": [
             "Here does come the bus.",
             "Here comes the bus.",
