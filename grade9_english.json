@@ -360,7 +360,7 @@
             "Has Ali finished his work?",
             "Have Ali finished his work?",
             "Did Ali has finished his work?",
-            "Ali has finished his work?"
+            "Ali have finished his work?"
           ],
           "correctAnswer": 0
         },
@@ -740,17 +740,6 @@
           "correctAnswer": 2
         },
         {
-          "id": "6",
-          "question": "We have ___ time, so hurry up.",
-          "options": [
-            "little",
-            "few",
-            "many",
-            "a few"
-          ],
-          "correctAnswer": 0
-        },
-        {
           "id": "7",
           "question": "___ students in my class speak French.",
           "options": [
@@ -768,7 +757,7 @@
             "much",
             "a little",
             "any",
-            "some"
+            "a"
           ],
           "correctAnswer": 2
         },
@@ -789,7 +778,7 @@
           "options": [
             "a",
             "an",
-            "the",
+            "these",
             "much"
           ],
           "correctAnswer": 0
@@ -818,7 +807,7 @@
         },
         {
           "id": "13",
-          "question": "___ these shoes are mine.",
+          "question": "___ shoes are mine.",
           "options": [
             "These",
             "This",
@@ -837,17 +826,6 @@
             "those"
           ],
           "correctAnswer": 2
-        },
-        {
-          "id": "15",
-          "question": "He has ___ friends in this town, so he feels lonely.",
-          "options": [
-            "a few",
-            "little",
-            "much",
-            "few"
-          ],
-          "correctAnswer": 3
         },
         {
           "id": "16",
@@ -914,7 +892,7 @@
           "id": "1",
           "question": "At 8 p.m. yesterday, I ___ dinner.",
           "options": [
-            "had",
+            "has",
             "am having",
             "have",
             "was having"
@@ -926,7 +904,7 @@
           "question": "They ___ football when it started to rain.",
           "options": [
             "were playing",
-            "played",
+            "play",
             "are playing",
             "was playing"
           ],
@@ -959,7 +937,7 @@
           "question": "I ___ TV when the phone rang.",
           "options": [
             "was watching",
-            "watched",
+            "watch",
             "am watching",
             "were watching"
           ],
@@ -970,7 +948,7 @@
           "question": "While we ___ home, we saw an accident.",
           "options": [
             "were walking",
-            "walked",
+            "walk",
             "are walking",
             "was walking"
           ],
@@ -1037,7 +1015,7 @@
           "options": [
             "is run",
             "was running",
-            "ran",
+            "run",
             "were running"
           ],
           "correctAnswer": 1
@@ -1057,7 +1035,7 @@
           "id": "14",
           "question": "I ___ a book when my friend called.",
           "options": [
-            "read",
+            "reads",
             "am reading",
             "were reading",
             "was reading"
@@ -1248,7 +1226,7 @@
         },
         {
           "id": "11",
-          "question": "___ you please help me? Select the imperative request.",
+          "question": "Select the imperative request.",
           "options": [
             "Helping me please.",
             "Please help me.",
@@ -1366,7 +1344,7 @@
           "id": "1",
           "question": "I ___ dinner when the lights went out.",
           "options": [
-            "cooked",
+            "cook",
             "am cooking",
             "were cooking",
             "was cooking"
@@ -1391,7 +1369,7 @@
             "was driving",
             "are driving",
             "were driving",
-            "drove"
+            "drive"
           ],
           "correctAnswer": 2
         },
@@ -1424,7 +1402,7 @@
             "am having",
             "were having",
             "was having",
-            "had"
+            "have"
           ],
           "correctAnswer": 2
         },
@@ -1455,7 +1433,7 @@
           "question": "They ___ home when they saw the accident.",
           "options": [
             "were walking",
-            "walked",
+            "walk",
             "was walking",
             "are walking"
           ],
@@ -1479,7 +1457,7 @@
             "was listening",
             "are listen",
             "were listening",
-            "listened yesterday"
+            "listen yesterday"
           ],
           "correctAnswer": 2
         },
@@ -1501,7 +1479,7 @@
             "was playing",
             "are played",
             "were playing",
-            "played"
+            "play"
           ],
           "correctAnswer": 2
         },
@@ -1531,7 +1509,7 @@
           "id": "16",
           "question": "While I ___ my bike, my brother fell.",
           "options": [
-            "rode",
+            "ride",
             "were riding",
             "am riding",
             "was riding"
@@ -1543,7 +1521,7 @@
           "question": "They ___ lunch when their guests arrived.",
           "options": [
             "were having",
-            "had",
+            "have",
             "was having",
             "are have"
           ],
@@ -2303,7 +2281,7 @@
           "id": "4",
           "question": "“Did you see Ali?” She asked me if I ___ Ali.",
           "options": [
-            "saw",
+            "see",
             "have seen",
             "did see",
             "had seen"
@@ -2509,7 +2487,7 @@
           "options": [
             "was breaking",
             "was broken",
-            "broke",
+            "break",
             "is broken by him yesterday"
           ],
           "correctAnswer": 1
@@ -2555,17 +2533,6 @@
             "was made",
             "made",
             "is make"
-          ],
-          "correctAnswer": 1
-        },
-        {
-          "id": "7",
-          "question": "The work ___ tomorrow.",
-          "options": [
-            "will finished",
-            "will be finished",
-            "will finish by them",
-            "is finishing"
           ],
           "correctAnswer": 1
         },
@@ -2643,17 +2610,6 @@
             "had been prepared",
             "have prepared",
             "were preparing"
-          ],
-          "correctAnswer": 1
-        },
-        {
-          "id": "15",
-          "question": "The car ___ next week.",
-          "options": [
-            "will repaired",
-            "will be repaired",
-            "will repair",
-            "is repairing"
           ],
           "correctAnswer": 1
         },
