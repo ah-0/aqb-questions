@@ -187,7 +187,7 @@
         },
         {
           "id": "17",
-          "question": "يبلغ عدد نوع عنصر مشع في عينة منه 8×10⁵ نواة، وبعد 120 ثانية يصبح العدد 10⁵ نواة، فيكون عمر النصف يساوي",
+          "question": "يبلغ عدد نوع عنصر مشع في عينة منه ⁦8×10⁵⁩ نواة، وبعد 120 ثانية يصبح العدد 10⁵ نواة، فيكون عمر النصف يساوي",
           "options": [
             "40 ثانية",
             "30 ثانية",
@@ -429,10 +429,10 @@
           "id": "37",
           "question": "لكي تعود النواة التي تقع فوق حزام الاستقرار إلى حزام الاستقرار فإنه يتفكك أحد نيتروناتها وفق المعادلة",
           "options": [
-            "1n → 1p + -1β",
-            "1n → 1p + γ",
-            "1n → 1p + 0β",
-            "1n → 1p + 1n"
+            "⁦1n → 1p + -1β⁩",
+            "⁦1n → 1p + γ⁩",
+            "⁦1n → 1p + 0β⁩",
+            "⁦1n → 1p + 1n⁩"
           ],
           "correctAnswer": 0,
           "canUseAsFlashcard": true
@@ -451,7 +451,7 @@
         },
         {
           "id": "39",
-          "question": "عنصر الناتج عن التفاعل النووي: 197Au + 1n → ? + Energy",
+          "question": "عنصر الناتج عن التفاعل النووي: ⁦197Au + 1n → ? + Energy⁩",
           "options": [
             "197Au",
             "196Au",
@@ -463,7 +463,7 @@
         },
         {
           "id": "40",
-          "question": "عنصر الناتج عن التفاعل النووي: 63Cu + 1n → ? + Energy",
+          "question": "عنصر الناتج عن التفاعل النووي: ⁦63Cu + 1n → ? + Energy⁩",
           "options": [
             "63Cu",
             "64Cu",
@@ -475,7 +475,7 @@
         },
         {
           "id": "41",
-          "question": "عنصر الناتج عن التفاعل النووي: 235U + 1n → ? + Energy",
+          "question": "عنصر الناتج عن التفاعل النووي: ⁦235U + 1n → ? + Energy⁩",
           "options": [
             "234U",
             "235U",
@@ -499,7 +499,7 @@
         },
         {
           "id": "43",
-          "question": "عنصر الناتج عن التفاعل النووي: 4He + 14N → ? + 1H + Heat Energy",
+          "question": "عنصر الناتج عن التفاعل النووي: ⁦4He + 14N → ? + 1H + Heat Energy⁩",
           "options": [
             "15C",
             "14N",
@@ -511,7 +511,7 @@
         },
         {
           "id": "44",
-          "question": "عنصر الناتج عن التفاعل النووي: 1n + 14N → ? + 1H + Heat Energy",
+          "question": "عنصر الناتج عن التفاعل النووي: ⁦1n + 14N → ? + 1H + Heat Energy⁩",
           "options": [
             "15C",
             "14C",
@@ -535,7 +535,7 @@
         },
         {
           "id": "46",
-          "question": "عنصر الناتج عن التفاعل النووي: 236U → ? + 141Ba + 3n",
+          "question": "عنصر الناتج عن التفاعل النووي: ⁦236U → ? + 141Ba + 3n⁩",
           "options": [
             "92Kr",
             "95Kr",
@@ -561,10 +561,10 @@
           "id": "48",
           "question": "لكي تعود النواة التي تقع تحت حزام الاستقرار إلى حزام الاستقرار فإنه يتفكك أحد بروتوناتها وفق المعادلة",
           "options": [
-            "1p → 1n + +1β",
-            "1p → 1n + -1β",
-            "1p → 1n + γ",
-            "1p → 1n + 0β"
+            "⁦1p → 1n + +1β⁩",
+            "⁦1p → 1n + -1β⁩",
+            "⁦1p → 1n + γ⁩",
+            "⁦1p → 1n + 0β⁩"
           ],
           "correctAnswer": 0,
           "canUseAsFlashcard": true
@@ -979,9 +979,9 @@
           "id": "9",
           "question": "العلاقة بين Kc و Kp للتفاعل: CO2(g) + H2(g) ⇌ CO(g) + H2O(g) هي:",
           "options": [
-            "Kp = Kc (RT)^(-1)",
+            "⁦Kp = Kc (RT)^(-1)⁩",
             "Kp = Kc",
-            "Kp = Kc (RT)^2",
+            "⁦Kp = Kc (RT)^2⁩",
             "Kp = 1/Kc"
           ],
           "correctAnswer": 1,
@@ -1003,10 +1003,10 @@
           "id": "11",
           "question": "عبارة ثابت التوازن للضغوط الجزئية للتفاعل: 4NO2(g) + O2(g) ⇌ 2N2O5(g) هي:",
           "options": [
-            "Kp = P_N2O5^2 / P_NO2^4",
-            "Kp = P_N2O5^2 / P_NO2^4 P_O2",
-            "Kp = P_NO2^4 × P_O2 / P_N2O5^2",
-            "Kp = P_NO2^4 / P_N2O5^2"
+            "⁦Kp = P_N2O5^2 / P_NO2^4⁩",
+            "⁦Kp = P_N2O5^2 / P_NO2^4 P_O2⁩",
+            "⁦Kp = P_NO2^4 × P_O2 / P_N2O5^2⁩",
+            "⁦Kp = P_NO2^4 / P_N2O5^2⁩"
           ],
           "correctAnswer": 1,
           "canUseAsFlashcard": true
@@ -1016,9 +1016,9 @@
           "question": "العلاقة بين Kc و Kp للتفاعل: 4NO2(g) + O2(g) ⇌ 2N2O5(g) هي:",
           "options": [
             "Kp = Kc",
-            "Kp = Kc (RT)^(-3)",
-            "Kp = Kc (RT)^2",
-            "Kp = Kc (RT)^3"
+            "⁦Kp = Kc (RT)^(-3)⁩",
+            "⁦Kp = Kc (RT)^2⁩",
+            "⁦Kp = Kc (RT)^3⁩"
           ],
           "correctAnswer": 1,
           "canUseAsFlashcard": true
@@ -1028,8 +1028,8 @@
           "question": "عبارة ثابت التوازن للتراكيز للتفاعل: C(s) + 2H2(g) ⇌ CH4(g) هي:",
           "options": [
             "Kc = [C]",
-            "Kc = [CH4] / [H2]^2",
-            "Kc = [H2]^2 / [CH4]",
+            "⁦Kc = [CH4] / [H2]^2⁩",
+            "⁦Kc = [H2]^2 / [CH4]⁩",
             "Kc = [CH4]"
           ],
           "correctAnswer": 1,
@@ -1040,8 +1040,8 @@
           "question": "عبارة ثابت التوازن للضغوط الجزئية للتفاعل: C(s) + 2H2(g) ⇌ CH4(g) هي:",
           "options": [
             "Kp = P_CH4",
-            "Kp = P_CH4 / P_H2^2",
-            "Kp = P_H2^2",
+            "⁦Kp = P_CH4 / P_H2^2⁩",
+            "⁦Kp = P_H2^2⁩",
             "Kp = P_H2 / P_CH4 × P_C"
           ],
           "correctAnswer": 1,
@@ -1052,8 +1052,8 @@
           "question": "العلاقة بين Kc و Kp للتفاعل: C(s) + 2H2(g) ⇌ CH4(g) هي:",
           "options": [
             "Kp = Kc",
-            "Kp = Kc (RT)^(-3)",
-            "Kp = Kc (RT)^(-1)",
+            "⁦Kp = Kc (RT)^(-3)⁩",
+            "⁦Kp = Kc (RT)^(-1)⁩",
             "Kp = Kc (RT)"
           ],
           "correctAnswer": 2,
@@ -1064,9 +1064,9 @@
           "question": "عبارة ثابت التوازن للتراكيز للتفاعل: N2(g) + 3H2(g) ⇌ 2NH3(g) هي:",
           "options": [
             "Kc = [NH3] / [N2][H2]",
-            "Kc = [NH3]^2 / [N2][H2]^3",
-            "Kc = [N2][H2]^3 / [NH3]^2",
-            "Kc = [N2] / [NH3]^2"
+            "⁦Kc = [NH3]^2 / [N2][H2]^3⁩",
+            "⁦Kc = [N2][H2]^3 / [NH3]^2⁩",
+            "⁦Kc = [N2] / [NH3]^2⁩"
           ],
           "correctAnswer": 1,
           "canUseAsFlashcard": true
@@ -1075,10 +1075,10 @@
           "id": "17",
           "question": "عبارة ثابت التوازن للضغوط الجزئية للتفاعل: N2(g) + 3H2(g) ⇌ 2NH3(g) هي:",
           "options": [
-            "Kp = P_NH3^2 / P_N2 × P_H2^3",
-            "Kp = P_N2 × P_H2^3 / P_NH3^2",
-            "Kp = P_N2 / P_NH3^2",
-            "Kp = P_H2^3 / P_NH3^2"
+            "⁦Kp = P_NH3^2 / P_N2 × P_H2^3⁩",
+            "⁦Kp = P_N2 × P_H2^3 / P_NH3^2⁩",
+            "⁦Kp = P_N2 / P_NH3^2⁩",
+            "⁦Kp = P_H2^3 / P_NH3^2⁩"
           ],
           "correctAnswer": 0,
           "canUseAsFlashcard": true
@@ -1087,10 +1087,10 @@
           "id": "18",
           "question": "العلاقة بين Kc و Kp للتفاعل: N2(g) + 3H2(g) ⇌ 2NH3(g) هي:",
           "options": [
-            "Kp = Kc (RT)^(-3)",
-            "Kp = Kc (RT)^(-2)",
+            "⁦Kp = Kc (RT)^(-3)⁩",
+            "⁦Kp = Kc (RT)^(-2)⁩",
             "Kp = Kc",
-            "Kp = Kc (RT)^2"
+            "⁦Kp = Kc (RT)^2⁩"
           ],
           "correctAnswer": 1,
           "canUseAsFlashcard": true
@@ -1100,9 +1100,9 @@
           "question": "عبارة ثابت التوازن للتراكيز للتفاعل: H2(g) + I2(g) ⇌ 2HI(g) هي:",
           "options": [
             "Kc = [HI] / [H2][I2]",
-            "Kc = [HI]^2 / [H2][I2]",
-            "Kc = [I2][H2] / [HI]^2",
-            "Kc = [I2] / [HI]^2"
+            "⁦Kc = [HI]^2 / [H2][I2]⁩",
+            "⁦Kc = [I2][H2] / [HI]^2⁩",
+            "⁦Kc = [I2] / [HI]^2⁩"
           ],
           "correctAnswer": 1,
           "canUseAsFlashcard": true
@@ -1112,9 +1112,9 @@
           "question": "عبارة ثابت التوازن للضغوط الجزئية للتفاعل: H2(g) + I2(g) ⇌ 2HI(g) هي:",
           "options": [
             "Kp = P_HI / P_H2 × P_I2",
-            "Kp = P_HI^2 / P_H2 × P_I2",
-            "Kp = P_H2 × P_I2 / P_HI^2",
-            "Kp = P_H2 / P_HI^2"
+            "⁦Kp = P_HI^2 / P_H2 × P_I2⁩",
+            "⁦Kp = P_H2 × P_I2 / P_HI^2⁩",
+            "⁦Kp = P_H2 / P_HI^2⁩"
           ],
           "correctAnswer": 1,
           "canUseAsFlashcard": true
@@ -1123,9 +1123,9 @@
           "id": "21",
           "question": "العلاقة بين Kc و Kp للتفاعل: H2(g) + I2(g) ⇌ 2HI(g) هي:",
           "options": [
-            "Kp = Kc (RT)^(+2)",
-            "Kp = Kc (RT)^(-2)",
-            "Kp = Kc (RT)^(-3)",
+            "⁦Kp = Kc (RT)^(+2)⁩",
+            "⁦Kp = Kc (RT)^(-2)⁩",
+            "⁦Kp = Kc (RT)^(-3)⁩",
             "Kp = Kc"
           ],
           "correctAnswer": 3,
@@ -1315,10 +1315,10 @@
           "id": "37",
           "question": "التركيز الابتدائي لكل من الهيدروجين واليود عند مزج 2 mol من H2 و 3 mol من I2 في وعاء حجمه 10 لتر:",
           "options": [
-            "[H2]0 = 0.2 mol.l^-1, [I2]0 = 0.3 mol.l^-1",
-            "[H2]0 = 2 mol.l^-1, [I2]0 = 3 mol.l^-1",
-            "[H2]0 = 0.3 mol.l^-1, [I2]0 = 0.2 mol.l^-1",
-            "[H2]0 = 0.2 mol.l^-1, [I2]0 = 0.2 mol.l^-1"
+            "⁦[H2]0 = 0.2 mol.l^-1, [I2]0 = 0.3 mol.l^-1⁩",
+            "⁦[H2]0 = 2 mol.l^-1, [I2]0 = 3 mol.l^-1⁩",
+            "⁦[H2]0 = 0.3 mol.l^-1, [I2]0 = 0.2 mol.l^-1⁩",
+            "⁦[H2]0 = 0.2 mol.l^-1, [I2]0 = 0.2 mol.l^-1⁩"
           ],
           "correctAnswer": 0,
           "canUseAsFlashcard": true
@@ -1327,10 +1327,10 @@
           "id": "41",
           "question": "وُضع 2 mol من \\(SO_3\\) في وعاء حجمه 10 L قبل بدء التفكك. ما التركيز الابتدائي لغاز \\(SO_3\\)؟",
           "options": [
-            "0.2 mol.l^-1",
-            "0.01 mol.l^-1",
-            "0.02 mol.l^-1",
-            "0.4 mol.l^-1"
+            "⁦0.2 mol.l^-1⁩",
+            "⁦0.01 mol.l^-1⁩",
+            "⁦0.02 mol.l^-1⁩",
+            "⁦0.4 mol.l^-1⁩"
           ],
           "correctAnswer": 0,
           "canUseAsFlashcard": true
