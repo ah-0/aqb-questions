@@ -475,7 +475,7 @@
           "question": "Quel pronom réfléchi complète « Tu … habilles rapidement » ?",
           "options": [
             "se",
-            "te",
+            "t'",
             "nous",
             "vous"
           ],
@@ -1763,7 +1763,7 @@
           "id": "8_16",
           "question": "Où place-t-on généralement les pronoms C.O.D et C.O.I dans une phrase déclarative ?",
           "options": [
-            "Après le nom sujet",
+            "Avant le sujet",
             "Après le verbe",
             "À la fin de la phrase",
             "Avant le verbe"
