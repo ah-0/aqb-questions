@@ -211,7 +211,7 @@
             "am sleeping",
             "have slept",
             "had been sleeping",
-            "slept"
+            "sleep"
           ],
           "correctAnswer": 2
         },
@@ -585,7 +585,7 @@
           "options": [
             "has been decorated",
             "is being decorated",
-            "was decorated",
+            "has been decorating",
             "was being decorated"
           ],
           "correctAnswer": 3
@@ -969,10 +969,10 @@
           "id": "6",
           "question": "Choose the sentence with correct punctuation for a non-defining relative clause.",
           "options": [
-            "My aunt who lives in Homs, is visiting us this week.",
-            "My aunt, who lives in Homs, is visiting us this week.",
-            "My aunt who lives in Homs is visiting us this week.",
-            "My aunt, who lives in Homs is visiting us this week."
+            "My only aunt who lives in Homs, is visiting us this week.",
+            "My only aunt, who lives in Homs, is visiting us this week.",
+            "My only aunt who lives in Homs is visiting us this week.",
+            "My only aunt, who lives in Homs is visiting us this week."
           ],
           "correctAnswer": 1
         },
