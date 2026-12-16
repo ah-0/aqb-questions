@@ -93,10 +93,6 @@
     {
       "name": "الفيزياء",
       "url": "https://ah-0.github.io/aqb-questions/grade9_physics.json"
-    },
-    {
-      "name": "الفيزياء والكيمياء (ملف مشترك قديم)",
-      "url": "https://ah-0.github.io/aqb-questions/grade9_physics-chemistry.json"
     }
   ]
 }
