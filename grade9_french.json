@@ -187,7 +187,7 @@
           "options": [
             "Je ne peux pas venir.",
             "Je ne peut pas venir.",
-            "Je n'peux pas venir.",
+            "Je n’peux pas venir.",
             "Je ne peux venir pas."
           ],
           "correctAnswer": 0
@@ -454,7 +454,7 @@
         }
       ],
       "error": null,
-      "name": "Le futur simple"
+      "name": "Le Futur simple"
     },
     {
       "id": "3",
@@ -475,7 +475,7 @@
           "question": "Quel pronom réfléchi complète « Tu … habilles rapidement » ?",
           "options": [
             "se",
-            "t'",
+            "t’",
             "nous",
             "vous"
           ],
@@ -1867,12 +1867,12 @@
         },
         {
           "id": "9_5",
-          "question": "Choisis la forme correcte : Ces efforts, le gouvernement les a ___.",
+          "question": "Choisis la forme correcte : Notre amie, nous l’avons ___ à protéger l’environnement.",
           "options": [
-            "prises",
-            "pris",
-            "prise",
-            "prendre"
+            "invités",
+            "invitée",
+            "invité",
+            "invitées"
           ],
           "correctAnswer": 1
         },

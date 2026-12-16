@@ -52,25 +52,25 @@
         },
         {
           "id": "5",
-          "question": "While the students _____ for the bus, it began to rain.",
+          "question": "___ you ever ___ sushi?",
           "options": [
-            "were waiting",
-            "wait",
-            "have waited",
-            "are waiting"
+            "Have / eaten",
+            "Were / eating",
+            "Does / eat",
+            "Had / ate"
           ],
           "correctAnswer": 0
         },
         {
           "id": "6",
-          "question": "At eight last night, we _____ dinner when the lights went out.",
+          "question": "I _____ this film twice, and I would like to see it again.",
           "options": [
-            "have had",
-            "were having",
-            "had",
-            "are having"
+            "have seen",
+            "see",
+            "am seeing",
+            "sees"
           ],
-          "correctAnswer": 1
+          "correctAnswer": 0
         },
         {
           "id": "7",
@@ -107,14 +107,14 @@
         },
         {
           "id": "10",
-          "question": "By the time the guests arrived, we _____ the table.",
+          "question": "We ___ this house since 2018, and we still live here.",
           "options": [
-            "have set",
-            "had set",
-            "were setting",
-            "set"
+            "had owned",
+            "owned",
+            "have owned",
+            "were owning"
           ],
-          "correctAnswer": 1
+          "correctAnswer": 2
         },
         {
           "id": "11",
@@ -129,12 +129,12 @@
         },
         {
           "id": "12",
-          "question": "When the coach finally arrived, the team _____ for nearly an hour.",
+          "question": "Rami ___ his assignment yet, so he cannot submit it.",
           "options": [
-            "have been waiting",
-            "are waiting",
-            "wait",
-            "had been waiting"
+            "hadn't finished",
+            "wasn't finishing",
+            "didn't finish",
+            "hasn't finished"
           ],
           "correctAnswer": 3
         },
@@ -173,25 +173,25 @@
         },
         {
           "id": "16",
-          "question": "I _____ a book when my friend phoned me.",
+          "question": "I ___ for the bus for half an hour, and it still hasn't arrived.",
           "options": [
-            "am reading",
-            "have read",
-            "had read",
-            "was reading"
+            "waited",
+            "was waiting",
+            "have been waiting",
+            "had waited"
           ],
-          "correctAnswer": 3
+          "correctAnswer": 2
         },
         {
           "id": "17",
-          "question": "She _____ the report before the meeting started.",
+          "question": "How long ___ your sister ___ English? She began three years ago and continues to study it.",
           "options": [
-            "had completed",
-            "was completing",
-            "completes",
-            "has completed"
+            "had / learned",
+            "was / learning",
+            "did / learn",
+            "has / been learning"
           ],
-          "correctAnswer": 0
+          "correctAnswer": 3
         },
         {
           "id": "18",
@@ -206,14 +206,14 @@
         },
         {
           "id": "19",
-          "question": "When the alarm rang, I _____ for only ten minutes.",
+          "question": "The sun _____ in the east, and it _____ now.",
           "options": [
-            "am sleeping",
-            "have slept",
-            "had been sleeping",
-            "sleep"
+            "rises / is rising",
+            "rose / is rising",
+            "rises / rises",
+            "is rising / rises"
           ],
-          "correctAnswer": 2
+          "correctAnswer": 0
         },
         {
           "id": "20",
@@ -258,10 +258,10 @@
           "id": "3",
           "question": "At eight o'clock yesterday evening, we ___ dinner when our guests arrived.",
           "options": [
-            "had",
+            "have",
             "have had",
             "were having",
-            "had had"
+            "are having"
           ],
           "correctAnswer": 2
         },
@@ -344,34 +344,34 @@
         },
         {
           "id": "11",
-          "question": "We ___ this house since 2018, and we still live here.",
+          "question": "By the time the guests arrived, we _____ the table.",
           "options": [
-            "had owned",
-            "owned",
-            "have owned",
-            "were owning"
+            "have set",
+            "had set",
+            "were setting",
+            "set"
           ],
-          "correctAnswer": 2
+          "correctAnswer": 1
         },
         {
           "id": "12",
-          "question": "Rami ___ his assignment yet, so he cannot submit it.",
+          "question": "When the coach finally arrived, the team _____ for nearly an hour.",
           "options": [
-            "hadn't finished",
-            "wasn't finishing",
-            "didn't finish",
-            "hasn't finished"
+            "have been waiting",
+            "are waiting",
+            "wait",
+            "had been waiting"
           ],
           "correctAnswer": 3
         },
         {
           "id": "13",
-          "question": "___ you ever ___ a horse?",
+          "question": "While the students _____ for the bus, it began to rain.",
           "options": [
-            "Have / ridden",
-            "Were / riding",
-            "Did / ride",
-            "Had / rode"
+            "were waiting",
+            "wait",
+            "have waited",
+            "are waiting"
           ],
           "correctAnswer": 0
         },
@@ -381,32 +381,32 @@
           "options": [
             "had moved",
             "moved",
-            "were moving",
+            "are moving",
             "have moved"
           ],
           "correctAnswer": 1
         },
         {
           "id": "15",
-          "question": "I ___ for the bus for half an hour, and it still hasn't arrived.",
+          "question": "I _____ a book when my friend phoned me.",
           "options": [
-            "waited",
-            "was waiting",
-            "have been waiting",
-            "had waited"
+            "am reading",
+            "have read",
+            "had read",
+            "was reading"
           ],
-          "correctAnswer": 2
+          "correctAnswer": 3
         },
         {
           "id": "16",
-          "question": "How long ___ your sister ___ English? She began three years ago and continues to study it.",
+          "question": "She _____ the report before the meeting started.",
           "options": [
-            "had / learned",
-            "was / learning",
-            "did / learn",
-            "has / been learning"
+            "had completed",
+            "was completing",
+            "completes",
+            "has completed"
           ],
-          "correctAnswer": 3
+          "correctAnswer": 0
         },
         {
           "id": "17",
@@ -471,7 +471,7 @@
         },
         {
           "id": "2",
-          "question": "Choose the correct passive form: The school repaired the computers last month.",
+          "question": "Choose the passive form in the same tense as the active sentence: The school repaired the computers last month.",
           "options": [
             "The computers were being repaired last month by the school.",
             "The computers were repaired last month by the school.",
@@ -493,7 +493,7 @@
         },
         {
           "id": "4",
-          "question": "Choose the correct passive form: The team was testing the new equipment at noon.",
+          "question": "Choose the passive form in the same tense as the active sentence: The team was testing the new equipment at noon.",
           "options": [
             "The new equipment was tested at noon by the team.",
             "The new equipment had been tested at noon by the team.",
@@ -515,7 +515,7 @@
         },
         {
           "id": "6",
-          "question": "Choose the correct passive form: The mechanic had fixed the engine before noon.",
+          "question": "Choose the passive form in the same tense as the active sentence: The mechanic had fixed the engine before noon.",
           "options": [
             "The engine has been fixed before noon by the mechanic.",
             "The engine had been fixed before noon by the mechanic.",
@@ -627,10 +627,10 @@
           "id": "16",
           "question": "Complete the sentence with the correct passive form: By the end of the day, the order ____ by the supervisor.",
           "options": [
-            "would have checked",
-            "would has been checked",
-            "would been checked",
-            "would have been checked"
+            "will have checked",
+            "will has been checked",
+            "will been checked",
+            "will have been checked"
           ],
           "correctAnswer": 3
         },
@@ -1151,7 +1151,7 @@
           "id": "2",
           "question": "We ______ the dentist at four tomorrow; the appointment is already arranged.",
           "options": [
-            "will see",
+            "saw",
             "are seeing",
             "are about to see",
             "see"
@@ -1173,7 +1173,7 @@
           "id": "4",
           "question": "She has already decided to study medicine; she _____ apply to medical school next year.",
           "options": [
-            "is applying",
+            "applied",
             "is about to",
             "will have",
             "is going to"
@@ -1197,8 +1197,8 @@
           "options": [
             "is raining",
             "is going to",
-            "will",
-            "is about to"
+            "rains",
+            "will have"
           ],
           "correctAnswer": 1
         },
@@ -1207,9 +1207,9 @@
           "question": "This time tomorrow, I ______ to Damascus.",
           "options": [
             "will have travelled",
-            "am travelling",
+            "travelled",
             "will be travelling",
-            "will travel"
+            "have travelled"
           ],
           "correctAnswer": 2
         },
@@ -1217,9 +1217,9 @@
           "id": "8",
           "question": "By the end of this week, Huda ______ all her examinations.",
           "options": [
-            "is going to finish",
-            "will be finishing",
-            "will finish",
+            "finishes",
+            "is finishing",
+            "finished",
             "will have finished"
           ],
           "correctAnswer": 3
@@ -1230,7 +1230,7 @@
           "options": [
             "opens",
             "will have opened",
-            "will open",
+            "opened",
             "is opening"
           ],
           "correctAnswer": 0
@@ -1241,8 +1241,8 @@
           "options": [
             "are about to open",
             "are opening",
-            "will open",
-            "open"
+            "opened",
+            "will have opened"
           ],
           "correctAnswer": 1
         },
@@ -1274,7 +1274,7 @@
           "options": [
             "will visit",
             "visit",
-            "am visiting",
+            "visited",
             "will have visited"
           ],
           "correctAnswer": 0
@@ -1294,10 +1294,10 @@
           "id": "15",
           "question": "At eight tonight, the children ______ their homework, so please keep the room quiet.",
           "options": [
-            "will do",
-            "will have done",
+            "do",
+            "have done",
             "will be doing",
-            "are doing"
+            "did"
           ],
           "correctAnswer": 2
         },
@@ -1329,8 +1329,8 @@
           "options": [
             "am about to meet",
             "am meeting",
-            "will meet",
-            "meet"
+            "met",
+            "have met"
           ],
           "correctAnswer": 1
         },
@@ -1350,8 +1350,8 @@
           "question": "By next June, my parents ______ in this house for twenty years.",
           "options": [
             "are going to live",
-            "will live",
-            "will be living",
+            "live",
+            "lived",
             "will have lived"
           ],
           "correctAnswer": 3
@@ -1399,7 +1399,7 @@
           "id": "4",
           "question": "If he ___ in my position, he would choose the second option.",
           "options": [
-            "was",
+            "am",
             "would be",
             "is",
             "were"
@@ -1952,7 +1952,7 @@
           "options": [
             "would put",
             "keeps",
-            "puts",
+            "putting",
             "had put"
           ],
           "correctAnswer": 0
@@ -1984,7 +1984,7 @@
           "question": "The baby keeps waking up at night. Her parents wish she ____ through the night.",
           "options": [
             "has slept",
-            "sleeps",
+            "sleeping",
             "had slept",
             "would sleep"
           ],
@@ -2218,12 +2218,12 @@
         },
         {
           "id": "17",
-          "question": "Not only _____ the instructions but also checked each answer.",
+          "question": "She not only _____ the instructions but also checked each answer.",
           "options": [
-            "did she read",
-            "she read",
-            "she reads",
-            "has she read"
+            "read",
+            "reads",
+            "reading",
+            "to read"
           ],
           "correctAnswer": 0
         },
@@ -2436,7 +2436,7 @@
           "question": "You ___ enter the laboratory without permission; it is prohibited.",
           "options": [
             "have to",
-            "shouldn’t",
+            "should",
             "don’t have to",
             "mustn’t"
           ],
@@ -3067,14 +3067,14 @@
         },
         {
           "id": "12",
-          "question": "Complete the sentence: Not only ___ the report, he also presented it to the class.",
+          "question": "Complete the sentence: Not only ___ the instructions, but she also checked each answer.",
           "options": [
-            "wrote he",
-            "he wrote",
-            "he did write",
-            "did he write"
+            "did she read",
+            "she read",
+            "she reads",
+            "has she read"
           ],
-          "correctAnswer": 3
+          "correctAnswer": 0
         },
         {
           "id": "13",
